@@ -1,0 +1,19 @@
+pytorch1.13.1: 
+@
+inout/ReduceMean"
+ReduceMean*
+axes@ *
+keepdims 	torch_jitZ+
+in%
+#
+batch
+
+channels
+y
+xb$
+out
+
+batch
+
+y
+xB
