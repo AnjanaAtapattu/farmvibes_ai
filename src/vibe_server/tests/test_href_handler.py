@@ -8,7 +8,6 @@ from typing import Any, Dict, List, cast
 
 import pytest
 from pystac import Asset, Item
-
 from vibe_core.data.utils import serialize_stac
 from vibe_core.datamodel import RunConfigInput, RunConfigUser
 from vibe_server.href_handler import LocalHrefHandler

@@ -10,7 +10,6 @@ import geopandas as gpd
 import pytest
 from shapely import geometry as shpg
 from shapely.geometry import MultiPolygon, Polygon
-
 from vibe_core.client import FarmvibesAiClient, get_default_vibe_client
 from vibe_core.data import ADMAgSeasonalFieldInput, DataVibe, ExternalReferenceList
 from vibe_core.data.core_types import GeometryCollection

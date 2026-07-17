@@ -8,7 +8,6 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 from pystac import Asset, Item
-
 from vibe_core.data import AlosProduct, Raster
 from vibe_dev.testing.op_tester import OpTester
 from vibe_lib.planetary_computer import AlosForestCollection

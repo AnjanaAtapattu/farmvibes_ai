@@ -8,7 +8,6 @@ from unittest.mock import Mock, patch
 
 import pytest
 from pyngrok.exception import PyngrokError
-
 from vibe_core.data import CarbonOffsetInfo, SeasonalFieldInformation
 from vibe_dev.testing.op_tester import OpTester
 

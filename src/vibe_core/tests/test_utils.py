@@ -7,7 +7,6 @@ from typing import Any, Dict, List, Tuple, cast
 
 import pytest
 from shapely import geometry as shpg
-
 from vibe_core.data import CategoricalRaster, Raster, RasterSequence
 from vibe_core.data.core_types import BaseVibe, DataVibe, DataVibeType, TimeSeries
 from vibe_core.data.utils import (

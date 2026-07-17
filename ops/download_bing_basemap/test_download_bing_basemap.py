@@ -8,7 +8,6 @@ from unittest.mock import MagicMock, patch
 import numpy as np
 from PIL import Image
 from shapely.geometry import Polygon, mapping
-
 from vibe_core.data import Raster
 from vibe_core.data.products import BingMapsProduct
 from vibe_dev.testing.op_tester import OpTester

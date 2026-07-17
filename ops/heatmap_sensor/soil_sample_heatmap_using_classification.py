@@ -16,7 +16,6 @@ from shapely.geometry import shape
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder, StandardScaler
-
 from vibe_core.data import DataVibe, gen_hash_id
 from vibe_core.data.core_types import GeometryCollection
 from vibe_core.data.rasters import Raster

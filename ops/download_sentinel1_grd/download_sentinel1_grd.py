@@ -10,7 +10,6 @@ from typing import Final, cast
 
 import planetary_computer as pc
 from requests import RequestException
-
 from vibe_core.data import DownloadedSentinel1Product, Sentinel1Product
 from vibe_core.file_downloader import download_file
 from vibe_lib.planetary_computer import (

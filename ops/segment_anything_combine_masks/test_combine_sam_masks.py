@@ -10,7 +10,6 @@ import numpy as np
 import pytest
 import xarray as xr
 from shapely import geometry as shpg
-
 from vibe_core.data.core_types import gen_guid
 from vibe_core.data.rasters import CategoricalRaster, SamMaskRaster
 from vibe_dev.testing.op_tester import OpTester

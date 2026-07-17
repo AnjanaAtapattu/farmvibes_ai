@@ -6,7 +6,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict
 
 import rioxarray as rio
-
 from vibe_core.data import AssetVibe, LandsatRaster, Raster, gen_guid
 from vibe_lib.raster import load_raster, load_raster_match
 

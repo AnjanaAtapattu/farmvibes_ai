@@ -16,7 +16,6 @@ import torch
 import torch.nn as nn
 from shapely import geometry as shpg
 from torch.utils.data import DataLoader
-
 from vibe_core.data import AssetVibe, gen_guid
 from vibe_core.data.sentinel import (
     S2ProcessingLevel,

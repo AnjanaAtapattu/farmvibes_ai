@@ -8,7 +8,6 @@ from typing import Any, Dict, List
 from pyngrok import ngrok
 from pyproj import Geod
 from shapely.geometry import shape
-
 from vibe_core.data import (
     CarbonOffsetInfo,
     FertilizerInformation,

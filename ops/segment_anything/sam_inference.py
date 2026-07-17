@@ -14,7 +14,6 @@ from shapely import geometry as shpg
 from shapely.geometry.base import BaseGeometry
 from torch.utils.data import DataLoader
 from torchvision.transforms.functional import resize
-
 from vibe_core.data import (
     AssetVibe,
     BBox,

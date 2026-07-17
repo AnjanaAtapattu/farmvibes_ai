@@ -12,7 +12,6 @@ import rasterio
 from pystac import Item
 from rasterio.enums import Resampling
 from rasterio.windows import Window
-
 from vibe_core.data import AssetVibe, Sentinel1Product, Sentinel1Raster, gen_guid
 from vibe_lib.planetary_computer import Sentinel1RTCCollection
 from vibe_lib.raster import FLOAT_COMPRESSION_KWARGS, get_profile_from_ref, serial_stack_bands

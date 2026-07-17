@@ -8,7 +8,6 @@ from typing import Any, Dict, List, Tuple
 from unittest.mock import Mock, patch
 
 import pytest
-
 from vibe_core.datamodel import RunDetails, RunStatus
 from vibe_server.orchestrator import WorkflowStateUpdate
 from vibe_server.workflow.runner import WorkflowChange

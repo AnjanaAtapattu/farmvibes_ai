@@ -7,7 +7,6 @@ from typing import List, cast
 
 from shapely import affinity as shpa
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe
 from vibe_core.data.core_types import BaseVibe
 from vibe_dev.testing.op_tester import OpTester

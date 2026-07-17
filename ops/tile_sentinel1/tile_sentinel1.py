@@ -10,7 +10,6 @@ import fiona
 import geopandas as gpd
 from shapely import geometry as shpg
 from shapely.geometry.base import BaseGeometry
-
 from vibe_core.data import (
     DownloadedSentinel1Product,
     Sentinel1Raster,

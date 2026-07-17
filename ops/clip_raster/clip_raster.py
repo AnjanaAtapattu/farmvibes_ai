@@ -9,7 +9,6 @@ from typing import Dict, TypeVar, cast
 import rioxarray as rio
 import xarray as xr
 from shapely import geometry as shpg
-
 from vibe_core.data import AssetVibe, DataVibe, Raster, gen_guid, gen_hash_id
 
 LOGGER = logging.getLogger(__name__)

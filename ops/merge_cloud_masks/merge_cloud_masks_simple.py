@@ -10,7 +10,6 @@ import rasterio
 from numpy.typing import NDArray
 from skimage.measure import label, regionprops
 from skimage.morphology import binary_dilation, disk
-
 from vibe_core.data import AssetVibe, Sentinel2CloudMask, Sentinel2CloudProbability, gen_guid
 from vibe_lib.raster import INT_COMPRESSION_KWARGS
 

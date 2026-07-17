@@ -37,12 +37,12 @@ from fastapi_utils.enums import StrEnum
 from pydantic import BaseModel as PyBaseModel
 from pydantic import Field, ValidationError, validator
 from pystac.item import Item
-
-import vibe_common.telemetry as telemetry
 from vibe_core.data.core_types import OpIOType
 from vibe_core.data.utils import get_base_type, is_container_type, serialize_stac
 from vibe_core.datamodel import decode, encode
 from vibe_core.utils import get_input_ids
+
+import vibe_common.telemetry as telemetry
 
 from .constants import (
     CACHE_PUBSUB_TOPIC,

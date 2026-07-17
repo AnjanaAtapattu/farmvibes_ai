@@ -13,7 +13,6 @@ import spyndex
 import xarray as xr
 from index import compute_methane, compute_ndre, compute_reci
 from shapely import geometry as shpg
-
 from vibe_core.data import Raster
 from vibe_dev.testing.op_tester import OpTester
 from vibe_lib.raster import save_raster_to_asset

@@ -8,7 +8,6 @@ from typing import Any, Dict, List, Tuple
 import pandas as pd
 from geopandas.geodataframe import GeoDataFrame
 from shapely.geometry import shape
-
 from vibe_core.admag_client import ADMAgClient
 from vibe_core.data import (
     ADMAgPrescription,

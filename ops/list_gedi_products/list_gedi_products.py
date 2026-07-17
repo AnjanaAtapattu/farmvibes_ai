@@ -6,7 +6,6 @@ from typing import Any, Dict, List
 
 from dateutil.parser import parse as parse_date
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe, GEDIProduct
 from vibe_lib.earthdata import EarthDataAPI
 

@@ -6,10 +6,10 @@ from tempfile import TemporaryDirectory
 from typing import Any, Dict
 
 from numpy.typing import NDArray
-
 from vibe_core.data import CategoricalRaster, Raster, gen_guid
-from vibe_lib import overlap_clustering
 from vibe_lib.raster import get_categorical_cmap, json_to_asset, load_raster, save_raster_to_asset
+
+from vibe_lib import overlap_clustering
 
 INT8_MAX_VALUE = 255
 

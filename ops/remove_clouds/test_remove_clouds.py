@@ -6,7 +6,6 @@ from datetime import datetime, timezone
 from typing import Any, Dict
 
 from shapely import geometry as shpg
-
 from vibe_core.data.sentinel import (
     Sentinel1RasterTileSequence,
     Sentinel2CloudMaskTileSequence,

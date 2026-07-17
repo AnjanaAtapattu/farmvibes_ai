@@ -6,7 +6,6 @@ from typing import Any, Dict, List, Tuple, Union
 
 from shapely import geometry as shpg
 from shapely import ops as shpo
-
 from vibe_core.data import Raster, gen_guid
 from vibe_core.data.rasters import RasterSequence
 

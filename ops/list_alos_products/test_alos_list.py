@@ -8,7 +8,6 @@ from unittest.mock import Mock, patch
 
 import pytest
 from pystac import Item
-
 from vibe_core.data import AlosProduct, DataVibe
 from vibe_dev.testing.op_tester import OpTester
 

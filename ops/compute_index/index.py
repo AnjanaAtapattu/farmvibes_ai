@@ -10,7 +10,6 @@ import spyndex
 import xarray as xr
 from scipy.ndimage import gaussian_filter
 from sklearn.neighbors import NearestNeighbors
-
 from vibe_core.data import Raster
 from vibe_lib.raster import (
     RGBA,

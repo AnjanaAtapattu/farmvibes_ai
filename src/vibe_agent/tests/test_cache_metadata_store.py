@@ -9,7 +9,6 @@ from typing import Any, Dict, Set, Tuple
 from unittest.mock import AsyncMock, Mock, call, patch
 
 import pytest
-
 from vibe_agent.cache_metadata_store import RedisCacheMetadataStore
 from vibe_agent.data_ops import DataOpsManager
 from vibe_agent.storage import asset_management

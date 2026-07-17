@@ -5,7 +5,6 @@ from typing import Any, Dict, List, cast
 
 from dateutil.parser import isoparse
 from shapely.geometry import shape
-
 from vibe_core.data import BBox, DataVibe, EsriLandUseLandCoverProduct
 from vibe_lib.planetary_computer import EsriLandUseLandCoverCollection
 

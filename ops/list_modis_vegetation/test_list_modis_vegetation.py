@@ -8,7 +8,6 @@ from unittest.mock import MagicMock, patch
 import pytest
 from pystac import Item
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe
 from vibe_dev.testing.op_tester import OpTester
 from vibe_lib.planetary_computer import Modis16DayVICollection

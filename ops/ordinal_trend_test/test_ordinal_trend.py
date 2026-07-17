@@ -10,7 +10,6 @@ import numpy as np
 import pytest
 from numpy._typing import NDArray
 from shapely import geometry as shpg
-
 from vibe_core.data import AssetVibe, OrdinalTrendTest, RasterPixelCount
 from vibe_dev.testing.op_tester import OpTester
 

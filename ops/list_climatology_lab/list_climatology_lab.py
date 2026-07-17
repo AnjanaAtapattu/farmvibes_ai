@@ -5,7 +5,6 @@ from datetime import datetime
 from typing import Dict, List
 
 from pystac.item import Item
-
 from vibe_core.data import DataVibe
 from vibe_core.data.products import ClimatologyLabProduct
 from vibe_lib.climatology_lab import (

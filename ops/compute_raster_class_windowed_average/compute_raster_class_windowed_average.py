@@ -8,7 +8,6 @@ from typing import Any, Dict, List
 import torch
 import torch.nn.functional as F
 from numpy.typing import NDArray
-
 from vibe_core.data import Raster, gen_guid
 from vibe_lib.raster import (
     RGBA,

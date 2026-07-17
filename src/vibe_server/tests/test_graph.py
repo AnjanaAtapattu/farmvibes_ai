@@ -5,7 +5,6 @@ import random
 from typing import Dict, List
 
 import pytest
-
 from vibe_server.workflow.graph import Graph
 
 

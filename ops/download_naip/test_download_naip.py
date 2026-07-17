@@ -6,7 +6,6 @@ from datetime import datetime, timezone
 from unittest.mock import MagicMock, patch
 
 from shapely.geometry import Polygon, box, mapping
-
 from vibe_core.data import NaipProduct
 from vibe_core.data.rasters import NaipRaster
 from vibe_dev.testing.op_tester import OpTester

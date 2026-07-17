@@ -36,7 +36,6 @@ from hydra_zen import instantiate
 from opentelemetry import trace
 from starlette.middleware.cors import CORSMiddleware
 from strenum import StrEnum
-
 from vibe_common.constants import (
     ALLOWED_ORIGINS,
     CONTROL_STATUS_PUBSUB,

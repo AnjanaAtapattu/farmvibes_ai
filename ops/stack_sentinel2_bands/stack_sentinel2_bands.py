@@ -12,7 +12,6 @@ import numpy as np
 from rasterio.features import rasterize
 from rasterio.vrt import WarpedVRT
 from rasterio.warp import Resampling
-
 from vibe_core.data import (
     AssetVibe,
     DownloadedSentinel2Product,

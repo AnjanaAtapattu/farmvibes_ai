@@ -14,7 +14,6 @@ import xarray as xr
 from numpy.typing import NDArray
 from shapely import geometry as shpg
 from torch import nn
-
 from vibe_core.data import DataVibe, Raster, RasterChunk, RasterSequence
 from vibe_core.data.core_types import gen_guid
 from vibe_dev.testing.op_tester import OpTester

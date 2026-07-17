@@ -10,7 +10,6 @@ from numpy.typing import NDArray
 from sklearn.linear_model import Ridge
 from sklearn.pipeline import Pipeline, make_pipeline
 from sklearn.preprocessing import PolynomialFeatures
-
 from vibe_core.data import Raster
 from vibe_lib.raster import get_cmap, json_to_asset, load_raster, save_raster_from_ref
 

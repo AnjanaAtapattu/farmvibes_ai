@@ -15,7 +15,6 @@ from shapely import geometry as shpg
 from shapely.geometry import shape
 from shapely.validation import make_valid
 from sklearn.mixture import GaussianMixture
-
 from vibe_core.data import DataVibe, gen_hash_id
 from vibe_core.data.core_types import AssetVibe, gen_guid
 from vibe_core.data.rasters import Raster

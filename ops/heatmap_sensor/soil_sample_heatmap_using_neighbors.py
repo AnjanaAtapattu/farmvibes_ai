@@ -15,7 +15,6 @@ from rasterio.crs import CRS
 from rasterio.enums import MergeAlg
 from rasterio.mask import mask
 from shapely.geometry import Polygon, shape
-
 from vibe_core.data import DataVibe, gen_hash_id
 from vibe_core.data.core_types import AssetVibe, GeometryCollection
 from vibe_core.data.rasters import Raster

@@ -8,7 +8,6 @@ from typing import Dict
 import numpy as np
 import rioxarray as rio
 import xarray as xr
-
 from vibe_core.data import AssetVibe, LandsatRaster, Raster, gen_guid
 from vibe_lib.raster import load_raster_match
 

@@ -8,7 +8,6 @@ from typing import Dict, List
 
 import pandas as pd
 from shapely import geometry as shpg
-
 from vibe_core.data import AssetVibe, FoodVibe, ProteinSequence, gen_guid
 
 

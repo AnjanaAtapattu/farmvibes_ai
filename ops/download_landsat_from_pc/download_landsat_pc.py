@@ -6,7 +6,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict, Optional
 
 import planetary_computer as pc
-
 from vibe_core.data import LandsatProduct, gen_hash_id
 from vibe_lib.planetary_computer import LandsatCollection
 

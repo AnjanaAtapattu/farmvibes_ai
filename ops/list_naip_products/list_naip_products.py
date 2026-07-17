@@ -7,7 +7,6 @@ from typing import Any, Dict, List, Tuple, cast
 
 from dateutil.parser import isoparse
 from shapely.geometry import shape
-
 from vibe_core.data import DataVibe, NaipProduct
 from vibe_lib.planetary_computer import NaipCollection
 

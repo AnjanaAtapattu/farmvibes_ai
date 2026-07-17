@@ -13,7 +13,6 @@ from PIL import Image, ImageDraw, ImageFont
 from rasterio.features import rasterize
 from rasterio.transform import from_bounds
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe, Raster, gen_guid
 from vibe_core.data.core_types import AssetVibe
 from vibe_lib.raster import INT_COMPRESSION_KWARGS

@@ -6,7 +6,6 @@ from unittest.mock import MagicMock, patch
 from uuid import UUID, uuid4
 
 import pytest
-
 from vibe_core.data.core_types import DataVibe, OpIOType
 from vibe_server.workflow.runner.runner import OpParallelism
 from vibe_server.workflow.workflow import EdgeLabel, EdgeType, GraphNodeType, InputFanOut

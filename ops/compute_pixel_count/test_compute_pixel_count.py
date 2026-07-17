@@ -11,7 +11,6 @@ import pytest
 import shapely.geometry as shpg
 import xarray as xr
 from compute_pixel_count import COUNTS_COLUMN, UNIQUE_VALUES_COLUMN
-
 from vibe_core.data import Raster, RasterPixelCount
 from vibe_dev.testing.op_tester import OpTester
 from vibe_lib.raster import save_raster_to_asset

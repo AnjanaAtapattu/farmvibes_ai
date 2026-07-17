@@ -8,7 +8,6 @@ from typing import Dict, List, Optional
 import numpy as np
 import pandas as pd
 from herbie import Herbie_latest
-
 from vibe_core.data import DataVibe, HerbieProduct
 
 N = 6  # latest file within the last N*frequecy hours

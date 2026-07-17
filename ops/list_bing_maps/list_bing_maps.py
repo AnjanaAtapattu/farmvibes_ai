@@ -6,7 +6,6 @@ from datetime import datetime
 from typing import Dict, List, Optional
 
 from pystac.item import Item
-
 from vibe_core.data import DataVibe
 from vibe_core.data.products import BingMapsProduct
 from vibe_lib.bing_maps import MAX_ZOOM_LEVEL, MIN_ZOOM_LEVEL, BingMapsCollection

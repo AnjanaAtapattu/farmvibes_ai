@@ -18,7 +18,6 @@ from shapely import ops as shpo
 from shapely.geometry.base import BaseGeometry
 from skimage.measure import label, regionprops
 from skimage.transform import rotate
-
 from vibe_core.data import CategoricalRaster, DataVibe, Raster
 from vibe_core.data.core_types import AssetVibe, GeometryCollection, gen_guid
 from vibe_lib.raster import MaskedArrayType

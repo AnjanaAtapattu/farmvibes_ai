@@ -7,7 +7,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict, cast
 
 import planetary_computer as pc
-
 from vibe_core.data import AssetVibe, CategoricalRaster, gen_guid, gen_hash_id
 from vibe_core.data.products import EsriLandUseLandCoverProduct
 from vibe_lib.planetary_computer import EsriLandUseLandCoverCollection

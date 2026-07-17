@@ -14,7 +14,6 @@ import rasterio
 from rasterio.enums import Resampling
 from rasterio.merge import merge
 from shapely import geometry as shpg
-
 from vibe_core.data import AssetVibe, Raster, RasterSequence, gen_guid
 from vibe_lib.raster import FLOAT_COMPRESSION_KWARGS, INT_COMPRESSION_KWARGS
 

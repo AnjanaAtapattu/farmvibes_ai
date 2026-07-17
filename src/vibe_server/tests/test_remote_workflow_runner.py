@@ -12,7 +12,6 @@ from unittest.mock import AsyncMock, patch
 import pydantic
 import pytest
 from shapely.geometry import Polygon, mapping
-
 from vibe_common.input_handlers import gen_stac_item_from_bounds
 from vibe_common.messaging import (
     ErrorContent,

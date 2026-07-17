@@ -7,7 +7,6 @@ from typing import Any, Dict, List
 
 from shapely import geometry as shpg
 from shapely.geometry.base import BaseGeometry
-
 from vibe_core.data import AirbusProduct, DataVibe, gen_guid
 from vibe_lib.airbus import AirBusAPI, Constellation
 

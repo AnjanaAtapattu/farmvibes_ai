@@ -11,7 +11,6 @@ from uuid import uuid4 as uuid
 
 import pytest
 from cloudevents.sdk.event import v1
-
 from vibe_common.constants import STATUS_PUBSUB_TOPIC, WORKFLOW_REQUEST_PUBSUB_TOPIC
 from vibe_common.dropdapr import TopicEventResponseStatus
 from vibe_common.messaging import (

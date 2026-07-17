@@ -5,7 +5,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict
 
 import xarray as xr
-
 from vibe_core.data import Sentinel2CloudProbability, gen_guid
 from vibe_lib.raster import load_raster, save_raster_to_asset
 

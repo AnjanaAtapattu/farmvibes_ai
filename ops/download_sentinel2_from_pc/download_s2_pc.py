@@ -9,7 +9,6 @@ from typing import Dict, Optional
 
 import planetary_computer as pc
 from azure.storage.blob import BlobClient
-
 from vibe_core.data import gen_guid
 from vibe_core.data.sentinel import DownloadedSentinel2Product, Sentinel2Product, discriminator_date
 from vibe_core.file_downloader import download_file

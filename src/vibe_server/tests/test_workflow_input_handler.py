@@ -9,7 +9,6 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 from shapely import geometry as shpg
-
 from vibe_common.input_handlers import gen_stac_item_from_bounds
 from vibe_core.data.core_types import BaseVibe, DataVibe, OpIOType
 from vibe_core.data.rasters import CategoricalRaster, Raster

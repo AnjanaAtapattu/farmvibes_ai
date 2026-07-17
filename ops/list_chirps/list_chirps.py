@@ -16,7 +16,6 @@ from pystac.asset import Asset
 from pystac.item import Item
 from shapely import geometry as shpg
 from shapely.geometry import Polygon, mapping
-
 from vibe_core.data import ChirpsProduct, DataVibe
 from vibe_core.data.core_types import BBox
 

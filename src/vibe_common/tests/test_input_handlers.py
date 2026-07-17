@@ -6,7 +6,6 @@ from typing import Any, Dict
 from unittest.mock import Mock, patch
 
 import pytest
-
 from vibe_common.input_handlers import gen_stac_item_from_bounds, handle_non_collection
 
 

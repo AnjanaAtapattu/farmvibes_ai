@@ -16,7 +16,6 @@ import debugpy
 from cloudevents.sdk.event import v1
 from dapr.conf import settings
 from opentelemetry import trace
-
 from vibe_common.constants import (
     CACHE_PUBSUB_TOPIC,
     CONTROL_STATUS_PUBSUB,

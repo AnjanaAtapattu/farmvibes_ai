@@ -6,7 +6,6 @@ from typing import Any, Dict, List, cast
 from dateutil.parser import parse
 from pystac import Item
 from shapely import geometry as shpg
-
 from vibe_core.data import AlosProduct, DataVibe
 from vibe_lib.planetary_computer import AlosForestCollection
 

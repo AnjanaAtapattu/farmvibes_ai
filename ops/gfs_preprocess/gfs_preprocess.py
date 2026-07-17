@@ -7,7 +7,6 @@ from typing import Any, Dict, List, Tuple, Union
 
 from azure.storage.blob import ContainerClient
 from shapely.geometry import Point, mapping
-
 from vibe_core.data import DataVibe, GfsForecast, gen_forecast_time_hash_id, gen_hash_id
 from vibe_lib.gfs_blob_utils import blob_url_from_offset, get_sas_uri
 

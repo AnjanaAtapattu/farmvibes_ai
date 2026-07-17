@@ -7,7 +7,6 @@ from typing import Dict, List
 
 from shapely import geometry as shpg
 from shapely import wkt
-
 from vibe_core.data import DataVibe
 from vibe_core.data.core_types import gen_hash_id
 from vibe_core.data.products import CDL_DOWNLOAD_URL, CDLProduct

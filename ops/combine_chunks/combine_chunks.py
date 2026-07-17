@@ -12,7 +12,6 @@ import geopandas as gpd
 import rasterio
 from rasterio.windows import Window
 from shapely import geometry as shpg
-
 from vibe_core.data import ChunkLimits, RasterChunk
 from vibe_core.data.core_types import AssetVibe, BBox, gen_guid
 from vibe_core.data.rasters import Raster

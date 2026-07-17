@@ -10,7 +10,6 @@ from unittest.mock import Mock, patch
 import pytest
 from pystac import Item
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe, Sentinel1Product
 from vibe_dev.testing.op_tester import OpTester
 from vibe_lib.planetary_computer import Sentinel1GRDCollection, Sentinel1RTCCollection

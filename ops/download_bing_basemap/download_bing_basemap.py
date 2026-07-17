@@ -8,7 +8,6 @@ from typing import Dict
 
 import rasterio
 from rasterio.transform import from_bounds
-
 from vibe_core.data import AssetVibe, BBox, Raster, gen_guid
 from vibe_core.data.products import BingMapsProduct
 from vibe_lib.bing_maps import BingMapsCollection

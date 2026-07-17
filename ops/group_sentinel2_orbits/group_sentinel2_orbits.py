@@ -7,7 +7,6 @@ from typing import Dict, List, Tuple, Union, cast
 
 from shapely import geometry as shpg
 from shapely.ops import unary_union
-
 from vibe_core.data.sentinel import (
     Sentinel2CloudMask,
     Sentinel2CloudMaskOrbitGroup,

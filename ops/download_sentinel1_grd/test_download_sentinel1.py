@@ -8,7 +8,6 @@ from zipfile import ZipFile
 
 import pytest
 from shapely import geometry as shpg
-
 from vibe_core.data import DownloadedSentinel1Product, Sentinel1Product
 from vibe_dev.testing.op_tester import OpTester
 from vibe_lib.planetary_computer import generate_sentinel1_blob_path

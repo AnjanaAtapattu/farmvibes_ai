@@ -7,7 +7,6 @@ from typing import Any, Dict, Optional
 
 import pandas as pd
 from shapely import geometry as shpg
-
 from vibe_core.data import DataSummaryStatistics, DataVibe, Raster, gen_guid
 from vibe_core.data.core_types import AssetVibe
 from vibe_lib.raster import load_raster_from_url

@@ -10,7 +10,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict, Final, List, cast
 
 from owslib.wcs import WebCoverageService
-
 from vibe_core.data import AssetVibe, DataVibe, Raster
 from vibe_core.data.core_types import gen_guid, gen_hash_id
 

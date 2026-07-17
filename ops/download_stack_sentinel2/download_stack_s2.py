@@ -14,7 +14,6 @@ import planetary_computer as pc
 from azure.storage.blob import BlobClient
 from rasterio.enums import Resampling
 from rasterio.features import rasterize
-
 from vibe_core.data import AssetVibe, gen_guid
 from vibe_core.data.sentinel import (
     Sentinel2CloudMask,

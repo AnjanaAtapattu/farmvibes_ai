@@ -8,7 +8,6 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 from shapely.geometry import Point, mapping
-
 from vibe_core.data import DataVibe
 from vibe_core.data.products import ClimatologyLabProduct
 from vibe_dev.testing.op_tester import OpTester

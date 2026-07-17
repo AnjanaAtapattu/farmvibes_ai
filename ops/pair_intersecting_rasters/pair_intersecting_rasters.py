@@ -4,7 +4,6 @@
 from typing import Dict, List, Union
 
 from shapely import geometry as shpg
-
 from vibe_core.data import Raster
 
 

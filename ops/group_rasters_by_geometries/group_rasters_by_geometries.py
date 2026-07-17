@@ -6,7 +6,6 @@ from functools import partial
 from typing import Dict, List
 
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe, Raster, RasterSequence
 from vibe_lib.geometry import is_approx_equal
 

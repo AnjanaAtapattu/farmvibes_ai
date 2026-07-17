@@ -7,7 +7,6 @@ from functools import partial
 from typing import Dict, List
 
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe, Era5Product
 
 VARS = {

@@ -7,7 +7,6 @@ from tempfile import TemporaryDirectory
 from typing import Any, Dict, List
 
 from shapely import geometry as shpg
-
 from vibe_core.data import AirbusProduct, AirbusRaster, AssetVibe, gen_guid
 from vibe_lib.airbus import IMAGE_FORMAT, AirBusAPI, Constellation
 from vibe_lib.geometry import norm_intersection

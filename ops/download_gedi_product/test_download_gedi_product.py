@@ -9,11 +9,11 @@ from unittest.mock import Mock, patch
 import h5py
 import numpy as np
 from shapely import geometry as shpg
-
-from vibe_core import file_downloader
 from vibe_core.data import GEDIProduct
 from vibe_dev.testing.op_tester import OpTester
 from vibe_lib.earthdata import EarthDataAPI
+
+from vibe_core import file_downloader
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(HERE, "download_gedi_product.yaml")

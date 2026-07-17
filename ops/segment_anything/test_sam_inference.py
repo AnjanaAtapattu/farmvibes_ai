@@ -13,7 +13,6 @@ import pytest
 import rioxarray as rio
 import xarray as xr
 from shapely import geometry as shpg
-
 from vibe_core.data import AssetVibe, GeometryCollection
 from vibe_core.data.core_types import gen_guid
 from vibe_core.data.rasters import CategoricalRaster, Raster, SamMaskRaster

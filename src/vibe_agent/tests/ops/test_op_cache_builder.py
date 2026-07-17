@@ -9,7 +9,6 @@ from typing import Any, Dict, List, Union
 from pystac import Item
 from pytest import fixture
 from shapely.geometry import Polygon, mapping
-
 from vibe_common.schemas import CacheInfo, ItemDict, OpResolvedDependencies
 from vibe_core.data.core_types import BaseVibe
 

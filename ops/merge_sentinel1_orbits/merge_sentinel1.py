@@ -11,7 +11,6 @@ from rasterio.enums import Resampling
 from rasterio.merge import merge
 from rasterio.vrt import WarpedVRT
 from shapely import geometry as shpg
-
 from vibe_core.data import AssetVibe, Sentinel1Raster, Sentinel1RasterOrbitGroup, gen_guid
 from vibe_lib.raster import FLOAT_COMPRESSION_KWARGS, tile_to_utm
 

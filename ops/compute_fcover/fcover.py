@@ -22,7 +22,6 @@ import numpy as np
 import xarray as xr
 from numpy.typing import NDArray
 from rasterio.warp import Resampling
-
 from vibe_core.data import Raster, gen_guid
 from vibe_lib.raster import get_cmap, json_to_asset, load_raster, save_raster_to_asset
 

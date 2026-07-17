@@ -5,7 +5,6 @@ from typing import Any, List
 from uuid import UUID, uuid4
 
 import pytest
-
 from vibe_common.messaging import OpIOType
 from vibe_core.data.utils import StacConverter, is_container_type, serialize_stac
 from vibe_dev.testing.fake_workflows_fixtures import (  # noqa

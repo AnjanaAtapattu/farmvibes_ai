@@ -13,7 +13,6 @@ from rasterio.windows import Window, bounds
 from shapely import geometry as shpg
 from shapely.geometry import mapping
 from shapely.ops import transform
-
 from vibe_core.data import ChunkLimits, Raster, RasterChunk, RasterSequence, gen_guid
 from vibe_lib.spaceeye.dataset import get_read_intervals, get_write_intervals
 

@@ -9,7 +9,6 @@ from typing import Dict, List, Union, cast
 import pandas as pd
 from protlearn.features import aaindex1
 from shapely import geometry as shpg
-
 from vibe_core.data import AssetVibe, FoodFeatures, FoodVibe, ProteinSequence, gen_guid
 
 PROTLEARN_FEAT_LIST: List[str] = [

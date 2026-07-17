@@ -8,7 +8,6 @@ from typing import Dict, List, TypeVar
 from shapely import geometry as shpg
 from shapely import ops as shpo
 from strenum import StrEnum
-
 from vibe_core.data import DataVibe
 
 T = TypeVar("T", bound=DataVibe)

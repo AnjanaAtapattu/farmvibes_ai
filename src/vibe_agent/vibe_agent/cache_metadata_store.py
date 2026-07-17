@@ -9,7 +9,6 @@ from redis.asyncio import Redis
 from redis.asyncio.retry import Retry as RedisRetry
 from redis.backoff import DEFAULT_BASE, DEFAULT_CAP, ExponentialBackoff  # type: ignore
 from redis.exceptions import BusyLoadingError, ConnectionError, TimeoutError
-
 from vibe_common.schemas import OpRunId
 from vibe_common.secret_provider import retrieve_dapr_secret
 

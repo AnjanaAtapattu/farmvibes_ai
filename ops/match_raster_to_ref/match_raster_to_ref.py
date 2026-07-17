@@ -6,7 +6,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict
 
 from rasterio.enums import Resampling
-
 from vibe_core.data import Raster, gen_guid
 from vibe_lib.raster import load_raster_match, save_raster_to_asset
 

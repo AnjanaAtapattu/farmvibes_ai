@@ -8,7 +8,6 @@ from typing import List, Tuple
 
 import pytest
 from shapely.geometry import Polygon, box, mapping, shape
-
 from vibe_core.data import AssetVibe, Raster, RasterSequence, gen_guid
 from vibe_dev.testing.op_tester import OpTester
 

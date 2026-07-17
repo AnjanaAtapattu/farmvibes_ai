@@ -8,7 +8,6 @@ from typing import Any, Dict, List
 
 import numpy as np
 import rasterio
-
 from vibe_core.data import AssetVibe, Raster, gen_guid, gen_hash_id
 from vibe_lib.raster import (
     RGBA,

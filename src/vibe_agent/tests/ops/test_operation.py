@@ -8,7 +8,6 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 from shapely import geometry as shpg
-
 from vibe_agent.ops import Operation, OperationFactory
 from vibe_agent.ops_helper import OpIOConverter
 from vibe_agent.storage.local_storage import LocalResourceExistsError

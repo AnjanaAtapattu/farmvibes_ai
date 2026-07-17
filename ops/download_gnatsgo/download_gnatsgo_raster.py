@@ -6,7 +6,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict, Optional
 
 import planetary_computer as pc
-
 from vibe_core.data import GNATSGOProduct, gen_hash_id
 from vibe_core.data.core_types import AssetVibe, gen_guid
 from vibe_core.data.rasters import GNATSGORaster

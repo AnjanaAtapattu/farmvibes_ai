@@ -9,7 +9,6 @@ import numpy as np
 import xarray as xr
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
-
 from vibe_core.data import AssetVibe, LandsatRaster, Raster, gen_guid
 from vibe_lib.raster import load_raster_match
 

@@ -10,7 +10,6 @@ import numpy as np
 import pandas as pd
 from numpy._typing import NDArray
 from scipy.stats import norm
-
 from vibe_core.data import AssetVibe, OrdinalTrendTest, RasterPixelCount, gen_guid
 
 NODATA = None

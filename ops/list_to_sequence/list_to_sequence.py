@@ -7,7 +7,6 @@ from typing import Any, Dict, List, Tuple
 
 from shapely.geometry import mapping, shape
 from shapely.ops import unary_union
-
 from vibe_core.data import Raster
 from vibe_core.data.rasters import RasterSequence
 

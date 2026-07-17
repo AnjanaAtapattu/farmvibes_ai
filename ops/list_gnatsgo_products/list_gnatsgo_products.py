@@ -4,7 +4,6 @@
 from typing import Dict, List
 
 from pystac import Item
-
 from vibe_core.data import DataVibe, GNATSGOProduct
 from vibe_lib.planetary_computer import GNATSGOCollection
 

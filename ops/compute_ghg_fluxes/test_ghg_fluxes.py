@@ -8,7 +8,6 @@ from typing import Dict, List, cast
 
 import pytest
 from shapely import geometry as shpg
-
 from vibe_core.data import GHGFlux, GHGProtocolVibe
 from vibe_dev.testing.op_tester import OpTester
 

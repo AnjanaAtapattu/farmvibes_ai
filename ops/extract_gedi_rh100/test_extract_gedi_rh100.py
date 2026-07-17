@@ -11,7 +11,6 @@ import h5py
 import numpy as np
 import pytest
 from shapely import geometry as shpg
-
 from vibe_core.data import AssetVibe, DataVibe, GEDIProduct, GeometryCollection
 from vibe_dev.testing.op_tester import OpTester
 

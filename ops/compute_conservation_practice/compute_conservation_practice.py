@@ -11,7 +11,6 @@ import rasterio
 from numpy.typing import NDArray
 from rasterio import Affine
 from rasterio.enums import Resampling
-
 from vibe_core.data import AssetVibe, gen_guid
 from vibe_core.data.rasters import Raster
 from vibe_lib.raster import DEFAULT_NODATA, resample_raster

@@ -9,7 +9,6 @@ from unittest.mock import patch
 
 import pytest
 from dapr.conf import settings
-
 from vibe_common.constants import PUBSUB_URL_TEMPLATE
 from vibe_common.messaging import (
     ErrorContent,

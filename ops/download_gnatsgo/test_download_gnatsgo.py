@@ -8,7 +8,6 @@ from unittest.mock import MagicMock, patch
 import pytest
 from pystac import Asset, Item
 from shapely.geometry import Point, mapping
-
 from vibe_core.data import GNATSGOProduct
 from vibe_core.data.rasters import GNATSGORaster
 from vibe_dev.testing.op_tester import OpTester

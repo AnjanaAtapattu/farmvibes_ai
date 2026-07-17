@@ -8,10 +8,10 @@ from typing import Any, Mapping, Optional
 
 from aiohttp import ClientResponse, ClientSession
 from aiohttp_retry import ExponentialRetry, RetryClient
+from vibe_core.data.json_converter import dump_to_json
 
 from vibe_common.constants import TRACEPARENT_HEADER_KEY
 from vibe_common.dapr import handle_aiohttp_timeout, process_dapr_response
-from vibe_core.data.json_converter import dump_to_json
 
 MAX_SESSION_ATTEMPTS = 10
 MAX_TIMEOUT_S = 30

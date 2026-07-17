@@ -12,7 +12,6 @@ from dapr.conf import settings
 from dapr.ext.grpc import App, TopicEventResponse
 from hydra_zen import builds
 from opentelemetry import trace
-
 from vibe_common.constants import CACHE_PUBSUB_TOPIC, CONTROL_STATUS_PUBSUB, STATUS_PUBSUB_TOPIC
 from vibe_common.dapr import dapr_ready
 from vibe_common.messaging import (

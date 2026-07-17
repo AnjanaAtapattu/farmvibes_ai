@@ -11,7 +11,6 @@ import fiona
 import geopandas as gpd
 from shapely import geometry as shpg
 from shapely.geometry.base import BaseGeometry
-
 from vibe_core.data import BBox, DataVibe, TimeRange
 from vibe_core.data.sentinel import ListTileData, Tile2Sequence, TileData, TileSequenceData
 from vibe_lib.spaceeye.dataset import get_read_intervals, get_write_intervals

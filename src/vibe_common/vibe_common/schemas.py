@@ -12,7 +12,6 @@ import yaml
 from pydantic.dataclasses import dataclass
 from pystac.item import Item
 from typing_extensions import TypedDict  # Required to avoid pydantic error
-
 from vibe_core.data.core_types import BaseVibe, TypeDictVibe, TypeParser
 from vibe_core.datamodel import TaskDescription
 from vibe_core.utils import rename_keys

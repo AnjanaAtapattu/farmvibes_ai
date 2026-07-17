@@ -11,7 +11,6 @@ import pandas as pd
 import rasterio
 from shapely import geometry as shpg
 from shapely.geometry import mapping
-
 from vibe_core.data import AssetVibe, CategoricalRaster, DataVibe
 from vibe_core.data.core_types import gen_guid, gen_hash_id
 from vibe_core.file_downloader import download_file

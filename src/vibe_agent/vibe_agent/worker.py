@@ -24,7 +24,6 @@ from hydra_zen import MISSING, builds, instantiate
 from opentelemetry import trace
 from pebble import ProcessFuture
 from pebble.common import ProcessExpired
-
 from vibe_common.constants import CONTROL_STATUS_PUBSUB, STATUS_PUBSUB_TOPIC
 from vibe_common.dapr import dapr_ready
 from vibe_common.messaging import (

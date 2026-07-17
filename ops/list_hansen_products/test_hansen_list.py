@@ -8,11 +8,11 @@ from typing import List
 from unittest.mock import Mock, patch
 
 import pytest
-
-from vibe_core import file_downloader
 from vibe_core.data import DataVibe
 from vibe_core.data.products import HansenProduct
 from vibe_dev.testing.op_tester import OpTester
+
+from vibe_core import file_downloader
 
 CONFIG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "list_hansen_products.yaml")
 DEFAULT_DATASET_FINAL_YEAR = 2022

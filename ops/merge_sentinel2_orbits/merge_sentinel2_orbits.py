@@ -7,7 +7,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict, List, Union
 
 from rasterio.merge import merge
-
 from vibe_core.data import (
     AssetVibe,
     Sentinel2CloudMask,

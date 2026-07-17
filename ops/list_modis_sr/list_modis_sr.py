@@ -6,7 +6,6 @@ from typing import Dict, List
 from dateutil.parser import parse
 from pystac import Item
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe, ModisProduct
 from vibe_lib.planetary_computer import Modis8DaySRCollection
 

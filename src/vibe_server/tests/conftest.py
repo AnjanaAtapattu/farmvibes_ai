@@ -5,7 +5,6 @@ from dataclasses import asdict
 from typing import Any, Dict
 
 import pytest
-
 from vibe_common.messaging import WorkMessage
 from vibe_core.datamodel import RunConfig, RunDetails, RunStatus, SpatioTemporalJson
 from vibe_dev.testing import anyio_backend

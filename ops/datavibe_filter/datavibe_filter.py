@@ -6,7 +6,6 @@ from functools import partial
 from typing import Dict
 
 from shapely.geometry import Polygon, box, mapping
-
 from vibe_core.data import DataVibe
 from vibe_core.data.core_types import gen_hash_id
 

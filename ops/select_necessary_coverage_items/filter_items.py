@@ -14,7 +14,6 @@ from typing import Dict, List, Optional, TypeVar
 from shapely import geometry as shpg
 from shapely import ops as shpo
 from shapely.geometry.base import BaseGeometry
-
 from vibe_core.data import DataVibe
 from vibe_lib.geometry import is_approx_within, norm_intersection
 

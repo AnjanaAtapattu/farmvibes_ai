@@ -10,7 +10,6 @@ import rasterio
 from numpy._typing import NDArray
 from rasterio.mask import mask
 from shapely import geometry as shpg
-
 from vibe_core.data import Raster, RasterPixelCount, gen_guid
 from vibe_core.data.core_types import AssetVibe, BaseGeometry
 

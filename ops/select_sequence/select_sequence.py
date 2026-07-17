@@ -6,7 +6,6 @@ from typing import Dict, List, Union
 
 import numpy as np
 from shapely.geometry import mapping
-
 from vibe_core.data import Raster, RasterSequence
 from vibe_core.data.core_types import gen_guid
 

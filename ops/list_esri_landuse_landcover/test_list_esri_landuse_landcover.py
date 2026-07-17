@@ -6,7 +6,6 @@ from datetime import datetime, timezone
 from typing import List, cast
 
 from shapely.geometry import Polygon, box, mapping
-
 from vibe_core.data import DataVibe
 from vibe_core.data.products import EsriLandUseLandCoverProduct
 from vibe_dev.testing.op_tester import OpTester

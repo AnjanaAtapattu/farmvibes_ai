@@ -8,7 +8,6 @@ from typing import List
 from cloudevents.sdk.event import v1
 from dapr.conf import settings
 from dapr.ext.grpc import App
-
 from vibe_common.constants import (
     CACHE_PUBSUB_TOPIC,
     CONTROL_PUBSUB_TOPIC,

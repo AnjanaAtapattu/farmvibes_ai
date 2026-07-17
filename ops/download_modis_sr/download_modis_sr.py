@@ -8,7 +8,6 @@ import numpy as np
 import planetary_computer as pc
 import rioxarray as rio
 import xarray as xr
-
 from vibe_core.data import ModisProduct, ModisRaster, gen_guid
 from vibe_lib.planetary_computer import Modis8DaySRCollection
 from vibe_lib.raster import save_raster_to_asset

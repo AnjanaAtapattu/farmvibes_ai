@@ -6,7 +6,6 @@ from datetime import datetime, timezone
 from typing import List, cast
 
 from shapely.geometry import Polygon, box, mapping
-
 from vibe_core.data import DataVibe, DemProduct
 from vibe_core.data.core_types import BaseVibe
 from vibe_dev.testing.op_tester import OpTester

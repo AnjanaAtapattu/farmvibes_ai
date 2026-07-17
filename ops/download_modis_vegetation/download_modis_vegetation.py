@@ -5,7 +5,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict, Optional
 
 import planetary_computer as pc
-
 from vibe_core.data import AssetVibe, ModisProduct, Raster, gen_guid
 from vibe_lib.planetary_computer import Modis16DayVICollection
 

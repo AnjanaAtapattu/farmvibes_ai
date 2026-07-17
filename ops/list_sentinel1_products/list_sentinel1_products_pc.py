@@ -6,7 +6,6 @@ from typing import Dict, List
 
 import planetary_computer as pc
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe, Sentinel1Product
 from vibe_lib.planetary_computer import (
     Sentinel1GRDCollection,

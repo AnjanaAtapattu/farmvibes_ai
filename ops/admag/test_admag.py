@@ -10,7 +10,6 @@ from unittest.mock import MagicMock, Mock, patch
 import geopandas as gpd
 import pytest
 from shapely import geometry as shpg
-
 from vibe_core.admag_client import ADMAgClient
 from vibe_core.data import (
     ADMAgPrescription,

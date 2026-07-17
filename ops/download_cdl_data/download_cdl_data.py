@@ -15,7 +15,6 @@ import requests
 import shapely.geometry as shpg
 from rasterio.merge import merge
 from shapely.geometry.base import BaseGeometry
-
 from vibe_core.data import AssetVibe, CategoricalRaster, DataVibe, gen_guid
 from vibe_lib.raster import json_to_asset, step_cmap_from_colors
 

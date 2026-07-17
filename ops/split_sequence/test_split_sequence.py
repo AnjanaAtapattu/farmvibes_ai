@@ -6,7 +6,6 @@ from datetime import datetime, timezone
 from typing import Any, Dict
 
 from shapely import geometry as shpg
-
 from vibe_core.data.sentinel import SpaceEyeRasterSequence
 from vibe_dev.testing.op_tester import OpTester
 

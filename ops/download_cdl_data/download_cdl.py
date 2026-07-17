@@ -9,7 +9,6 @@ from zipfile import ZipFile
 
 import numpy as np
 import pandas as pd
-
 from vibe_core.data import AssetVibe, CategoricalRaster, gen_guid
 from vibe_core.data.products import CDL_DOWNLOAD_URL, CDLProduct
 from vibe_core.file_downloader import download_file

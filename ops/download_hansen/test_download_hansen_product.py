@@ -8,10 +8,10 @@ from unittest.mock import Mock, patch
 
 import pytest
 from shapely import geometry as shpg
-
-from vibe_core import file_downloader
 from vibe_core.data import HansenProduct, Raster
 from vibe_dev.testing.op_tester import OpTester
+
+from vibe_core import file_downloader
 
 
 @pytest.fixture

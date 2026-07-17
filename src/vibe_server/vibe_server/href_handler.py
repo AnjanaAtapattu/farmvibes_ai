@@ -7,7 +7,6 @@ from typing import List, Optional, Union
 
 from azure.core.credentials import TokenCredential
 from pystac import Asset, Item
-
 from vibe_common.messaging import OpIOType
 from vibe_common.tokens import BlobTokenManagerConnectionString, BlobTokenManagerCredentialed
 from vibe_core.data.utils import deserialize_stac, serialize_stac

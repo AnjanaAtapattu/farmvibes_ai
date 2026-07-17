@@ -7,7 +7,6 @@ from typing import Dict, List
 
 from shapely import geometry as shpg
 from shapely.ops import unary_union
-
 from vibe_core.data import AirbusPrice, AirbusProduct, gen_guid
 from vibe_lib.airbus import AirBusAPI, Constellation
 from vibe_lib.geometry import norm_intersection

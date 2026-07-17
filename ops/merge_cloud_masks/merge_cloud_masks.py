@@ -14,7 +14,6 @@ from numpy.typing import NDArray
 from osgeo import gdal, gdalconst
 from skimage.measure import label, regionprops
 from skimage.morphology import binary_dilation, disk
-
 from vibe_core.data import AssetVibe, Sentinel2CloudMask, Sentinel2CloudProbability, gen_guid
 from vibe_lib.raster import load_raster_from_url
 from vibe_lib.spaceeye.utils import find_s2_product

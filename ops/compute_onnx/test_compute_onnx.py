@@ -16,7 +16,6 @@ from numpy.typing import NDArray
 from shapely import geometry as shpg
 from torch import nn
 from torch.nn.parameter import Parameter
-
 from vibe_core.data import AssetVibe, Raster
 from vibe_core.data.core_types import gen_guid
 from vibe_core.data.rasters import RasterSequence

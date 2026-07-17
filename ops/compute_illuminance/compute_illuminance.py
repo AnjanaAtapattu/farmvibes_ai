@@ -5,7 +5,6 @@
 from typing import Dict, List, Union, cast
 
 import rasterio
-
 from vibe_core.data import RasterIlluminance, Sentinel2CloudMask, Sentinel2Raster
 from vibe_lib.spaceeye.illumination import MIN_CLEAR_RATIO, masked_average_illuminance
 from vibe_lib.spaceeye.utils import QUANTIFICATION_VALUE

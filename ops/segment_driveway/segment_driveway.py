@@ -14,7 +14,6 @@ from numpy.typing import NDArray
 from rasterio.enums import Resampling
 from rasterio.windows import Window
 from shapely import geometry as shpg
-
 from vibe_core.data import AssetVibe, gen_guid
 from vibe_core.data.rasters import CategoricalRaster, Raster
 from vibe_lib.raster import resample_raster

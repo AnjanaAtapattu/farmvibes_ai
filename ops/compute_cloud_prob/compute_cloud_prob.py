@@ -9,7 +9,6 @@ import numpy as np
 import onnxruntime as ort
 from numpy.typing import NDArray
 from rasterio.enums import Resampling
-
 from vibe_core.data import (
     AssetVibe,
     S2ProcessingLevel,

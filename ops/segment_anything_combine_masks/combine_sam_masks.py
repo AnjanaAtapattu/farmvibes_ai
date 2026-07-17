@@ -9,7 +9,6 @@ import numpy as np
 import rasterio
 import torch
 from torchvision.ops.boxes import batched_nms, box_area
-
 from vibe_core.data import AssetVibe, BBox, CategoricalRaster, ChipWindow, SamMaskRaster, gen_guid
 
 

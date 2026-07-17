@@ -10,7 +10,6 @@ import pandas as pd
 import xarray as xr
 from numpy.typing import NDArray
 from sklearn.preprocessing import StandardScaler
-
 from vibe_core.data import CategoricalRaster, Raster, TimeSeries, gen_guid
 from vibe_lib.gaussian_mixture import (
     cluster_data,

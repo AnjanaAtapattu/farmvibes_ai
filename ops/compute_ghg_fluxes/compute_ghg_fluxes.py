@@ -9,7 +9,6 @@ from typing import Dict, List, Optional, Tuple, Union
 import geopandas
 from pyproj import Geod
 from shapely import geometry as shpg
-
 from vibe_core.data import GHGFlux, GHGProtocolVibe, gen_hash_id
 
 

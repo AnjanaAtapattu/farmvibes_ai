@@ -8,7 +8,6 @@ from typing import Dict, cast
 import geopandas as gpd
 import osmnx as ox
 from shapely import geometry as shpg
-
 from vibe_core.data import DataVibe, GeometryCollection
 from vibe_core.data.core_types import AssetVibe, gen_guid
 from vibe_lib.geometry import wgs_to_utm

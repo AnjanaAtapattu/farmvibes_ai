@@ -7,9 +7,9 @@ from typing import Dict, List, cast
 from urllib.parse import urljoin
 
 import geopandas as gpd
-
 from vibe_core.data import DataVibe, HansenProduct
 from vibe_core.file_downloader import verify_url
+
 from vibe_lib import glad
 
 DATASET_START_YEAR = 2000

@@ -13,7 +13,6 @@ import numpy as np
 from geopandas.array import GeometryArray
 from shapely import geometry as shpg
 from shapely.geometry.base import BaseGeometry
-
 from vibe_core.data import AssetVibe, DataVibe, GEDIProduct, GeometryCollection, gen_guid
 from vibe_core.data.core_types import BBox
 

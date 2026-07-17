@@ -13,7 +13,6 @@ from typing import Any, Callable, Dict, Final, List, cast
 import pandas as pd
 from ambient_api.ambientapi import AmbientAPI, AmbientWeatherStation
 from shapely.geometry import shape
-
 from vibe_core.data import AssetVibe, DataVibe, gen_guid, gen_hash_id
 from vibe_core.data.weather import WeatherVibe
 

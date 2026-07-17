@@ -5,7 +5,6 @@ from datetime import datetime
 from typing import Any
 
 import pytest
-
 from vibe_common.vibe_dapr_client import VibeDaprClient
 from vibe_core.datamodel import Message, SpatioTemporalJson
 

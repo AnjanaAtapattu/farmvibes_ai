@@ -8,7 +8,6 @@ from typing import Dict, List, Tuple
 import numpy as np
 import xarray as xr
 from numpy.typing import NDArray
-
 from vibe_core.data import RasterChunk
 from vibe_core.data.rasters import Raster
 from vibe_lib.raster import read_chunk_series, save_raster_to_asset

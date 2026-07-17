@@ -12,7 +12,6 @@ import pytest
 import rasterio
 from pystac import Asset, Item
 from shapely import geometry as shpg
-
 from vibe_core.data import Sentinel1Product, Sentinel1Raster
 from vibe_dev.testing.op_tester import OpTester
 from vibe_lib.planetary_computer import Sentinel1RTCCollection

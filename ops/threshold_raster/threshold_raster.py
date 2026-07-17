@@ -5,7 +5,6 @@ from tempfile import TemporaryDirectory
 from typing import Dict, Optional, cast
 
 import numpy as np
-
 from vibe_core.data import Raster
 from vibe_lib.raster import MaskedArrayType, load_raster, save_raster_from_ref
 

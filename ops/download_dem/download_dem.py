@@ -7,7 +7,6 @@ from tempfile import TemporaryDirectory
 from typing import Any, Dict, List, cast
 
 import planetary_computer as pc
-
 from vibe_core.data import AssetVibe, DemProduct, DemRaster, gen_guid, gen_hash_id
 from vibe_lib.planetary_computer import validate_dem_provider
 from vibe_lib.raster import RGBA, interpolated_cmap_from_colors, json_to_asset

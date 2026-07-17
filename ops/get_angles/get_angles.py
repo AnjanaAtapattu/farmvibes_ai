@@ -22,7 +22,6 @@ from rasterio.warp import Resampling
 from rioxarray.merge import merge_arrays
 from shapely import geometry as shpg
 from shapely.geometry.base import BaseGeometry
-
 from vibe_core.data import AssetVibe, Raster, gen_guid
 from vibe_lib.raster import get_crs
 

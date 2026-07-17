@@ -11,7 +11,6 @@ from azure.cosmos.exceptions import CosmosHttpResponseError
 from pystac import Asset, Item
 from shapely import geometry as shpg
 from shapely.geometry import Polygon, mapping
-
 from vibe_agent.storage.remote_storage import CosmosStorage
 from vibe_agent.storage.storage import AssetCopyHandler, ItemDict
 from vibe_common.schemas import CacheInfo

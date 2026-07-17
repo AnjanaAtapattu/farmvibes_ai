@@ -8,12 +8,12 @@ from typing import List, Tuple, cast
 from unittest.mock import Mock, patch
 
 import pytest
-
-from vibe_core import file_downloader
 from vibe_core.data import DataVibe
 from vibe_core.data.products import GLADProduct
 from vibe_core.utils import ensure_list
 from vibe_dev.testing.op_tester import OpTester
+
+from vibe_core import file_downloader
 
 VALID_GLAD_YEARS = [2000, 2020]
 CONFIG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "list_glad_products.yaml")

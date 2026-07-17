@@ -5,7 +5,6 @@ import os
 from typing import Dict, Final, List, Tuple, cast
 
 from dapr.conf import settings
-
 from vibe_core.cli.local import DATA_SUFFIX
 
 HeaderDict = Dict[str, str]

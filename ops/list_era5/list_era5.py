@@ -7,7 +7,6 @@ from typing import Any, Dict, List
 from dateutil.parser import isoparse
 from shapely import geometry as shpg
 from shapely.geometry import mapping
-
 from vibe_core.data import DataVibe, Era5Product
 from vibe_lib.planetary_computer import Era5Collection
 

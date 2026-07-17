@@ -13,7 +13,6 @@ from pystac.catalog import Catalog, CatalogType
 from pystac.collection import Collection, Extent
 from pystac.item import Item
 from pystac.stac_io import DefaultStacIO
-
 from vibe_common.schemas import CacheInfo, OpRunId
 from vibe_core.utils import ensure_list
 
