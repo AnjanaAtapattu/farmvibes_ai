@@ -60,7 +60,7 @@ jobs:
           pip install pyright ruff
       - name: Install package
         run: |
-          pip install ${{ matrix.package-to-test }}[test] --find-links dist
+          pip install "$(ls dist/${{ matrix.package-to-test }}-*.whl)[test]" --find-links dist
       - name: Lint with ruff
         run: |
           ruff check ./src/${{ matrix.package-to-test }} --config ./.ruff.toml
