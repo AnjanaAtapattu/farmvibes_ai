@@ -69,7 +69,7 @@ jobs:
           pyright ./src/${{ matrix.package-to-test }}
       - name: Test with pytest
         run: |
-          pip install vibe_dev --find-links dist
+          pip install "$(ls dist/vibe_dev-*.whl)" --find-links dist
           pytest ./src/${{ matrix.package-to-test}} -v --junitxml=junit/test-results.xml --cov=. --cov-report=xml
 
   ops-test:
